@@ -20,7 +20,7 @@ jobs:
 
 
       - name: Extract BASKET project
-        run: unzip -q BASKET-Phone-Build.zip -d source
+        run: unzip -q Basket---app-Me.zip -d source
 
       - name: Build APK
         working-directory: source/Basket---app-Me
